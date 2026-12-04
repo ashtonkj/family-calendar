@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy · Family Calendar</title>
+  <meta name="description" content="Family Calendar collects no data. Your family's calendar syncs phone to phone, end-to-end encrypted.">
+  <style>
+    body { margin: 0; background: #f4f3ef; color: #16161a; font: 17px/1.6 Georgia, serif; }
+    main { max-width: 42rem; margin: 3rem auto; padding: 2.5rem 2rem; background: #fff; }
+    h1, h2 { font-family: "Helvetica Neue", Arial, sans-serif; }
+    h2 { font-size: 1.1rem; margin-top: 2rem; }
+    @media (max-width: 40rem) { main { margin: 0; } }
+  </style>
+</head>
+<body>
+<main>
+<h1>Privacy policy: Family Calendar</h1>
+<p><strong>Last updated:</strong> 3 December 2026</p>
+<p>Family Calendar is published by Nameless Interactive. It is built so
+that we cannot see your data.</p>
+<h2 id="what-we-collect">What we collect</h2>
+<p><strong>Nothing.</strong> We run no servers that receive your data,
+and the app contains no analytics, crash reporting, advertising or
+sign-in SDKs. We do not know who uses the app.</p>
+<h2 id="what-the-app-stores-on-your-phone">What the app stores on your
+phone</h2>
+<ul>
+<li>Your family’s calendar events, chores and lists, in an encrypted
+database on your phone.</li>
+<li>Cryptographic keys, protected by the Android Keystore.</li>
+<li>The names and devices of family members you add.</li>
+<li>The secret URLs of any <code>.ics</code> calendars you add,
+encrypted, and <strong>only on the phone that added them</strong>.</li>
+</ul>
+<h2 id="how-data-leaves-your-phone">How data leaves your phone</h2>
+<ul>
+<li><strong>To your family’s other phones.</strong> Changes are
+encrypted on your phone and sent directly to the other phones you have
+paired, over your local network or the internet. Only your family’s
+devices hold the keys to read them.</li>
+<li><strong>Relay servers.</strong> When two phones cannot reach each
+other directly, their encrypted traffic may pass through a public relay
+run by the Iroh project (n0). A relay can see network metadata such as
+IP addresses and the public identifiers of the two devices, and cannot
+read the contents. See https://www.iroh.computer for their
+practices.</li>
+<li><strong>Your calendar provider.</strong> If you add an
+<code>.ics</code> link, your phone downloads it from that provider
+directly. Only the busy/free blocks (or the level of detail you pick)
+are shared with your family; the link itself is never shared.</li>
+<li><strong>An optional anchor.</strong> If you run the Family Calendar
+anchor on your own computer, it stores encrypted updates it cannot
+read.</li>
+</ul>
+<h2 id="permissions">Permissions</h2>
+<ul>
+<li><strong>Camera:</strong> to scan a pairing QR code. Images are not
+stored or sent.</li>
+<li><strong>Notifications and exact alarms:</strong> to show event
+reminders you set, scheduled on your phone.</li>
+<li><strong>Network and Wi-Fi state, multicast:</strong> to find and
+sync with your family’s phones.</li>
+<li><strong>Boot completed:</strong> to restore reminders after a
+restart.</li>
+</ul>
+<h2 id="your-choices">Your choices</h2>
+<p>Remove a device from the Family screen and the family’s keys rotate
+so that device cannot read new changes. Uninstalling the app deletes its
+local data; the recovery phrase is the only way to restore it.</p>
+<h2 id="children">Children</h2>
+<p>The app is not directed at children under 13 and we do not knowingly
+collect their data (we collect none).</p>
+<h2 id="contact">Contact</h2>
+<p>namelessinteractive@gmail.com</p>
+</main>
+</body>
+</html>
